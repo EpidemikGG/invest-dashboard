@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-11-30T21:29:20Z",
+  "fetched_at": "2026-12-01T10:54:17Z",
   "quotes": {
     "MSFT": {
-      "price": 486.14,
+      "price": 486.10999,
       "price_time": "2026-11-30T20:59:00Z",
       "currency": "USD",
       "source": "Twelve Data",
@@ -16,7 +16,7 @@
       "exchange": "NYSE"
     },
     "GOOGL": {
-      "price": 294.87,
+      "price": 294.78,
       "price_time": "2026-11-30T20:59:00Z",
       "currency": "USD",
       "source": "Twelve Data",
