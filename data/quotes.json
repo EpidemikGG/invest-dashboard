@@ -1,23 +1,23 @@
 {
-  "fetched_at": "2026-12-23T07:13:21Z",
+  "fetched_at": "2026-12-23T14:53:27Z",
   "quotes": {
     "MSFT": {
-      "price": 458.89999,
-      "price_time": "2026-12-22T20:59:00Z",
+      "price": 459.115,
+      "price_time": "2026-12-23T14:53:00Z",
       "currency": "USD",
       "source": "Twelve Data",
       "exchange": "NASDAQ"
     },
     "BRK.B": {
-      "price": 584.039978,
-      "price_time": "2026-12-22T20:59:00Z",
+      "price": 587.185,
+      "price_time": "2026-12-23T14:52:00Z",
       "currency": "USD",
       "source": "Twelve Data",
       "exchange": "NYSE"
     },
     "GOOGL": {
-      "price": 289.89999,
-      "price_time": "2026-12-22T20:59:00Z",
+      "price": 289.31,
+      "price_time": "2026-12-23T14:53:00Z",
       "currency": "USD",
       "source": "Twelve Data",
       "exchange": "NASDAQ"
